@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbearia do João</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #111; color: #fff; }
+    .hero {
+      min-height: 70vh; display: flex; flex-direction: column;
+      justify-content: center; align-items: center; text-align: center;
+      padding: 30px 20px;
+      background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.8)), url("fotos/foto1.jpg") center/cover #222;
+    }
+    h1 { margin: 0 0 10px; font-size: 36px; color: #f5c542; }
+    h2 { text-align: center; color: #f5c542; margin: 0 0 20px; }
+    .sub { font-size: 18px; color: #ddd; margin-bottom: 24px; }
+    section { padding: 40px 20px; max-width: 700px; margin: auto; }
+    .botao {
+      display: inline-block; padding: 16px 32px; background: #25d366; color: #fff;
+      text-decoration: none; font-size: 18px; font-weight: bold; border-radius: 10px;
+    }
+    .card {
+      display: flex; justify-content: space-between; background: #1c1c1c;
+      padding: 16px; border-radius: 10px; margin-bottom: 12px; font-size: 18px;
+    }
+    .preco { color: #f5c542; font-weight: bold; }
+    .galeria { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .galeria img { width: 100%; height: 160px; object-fit: cover; border-radius: 10px; background: #222; }
+    .centro { text-align: center; color: #ccc; font-size: 17px; line-height: 1.6; }
+    footer { text-align: center; padding: 30px 20px 90px; color: #777; font-size: 14px; }
+    .flutuante {
+      position: fixed; right: 16px; bottom: 16px; background: #25d366; color: #fff;
+      padding: 14px 20px; border-radius: 30px; text-decoration: none; font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,.5);
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Barbearia do João</h1>
+    <p class="sub">Corte, barba e sobrancelha com hora marcada</p>
+    <a class="botao" href="https://wa.me/5500000000000">Agendar no WhatsApp</a>
+  </div>
+
+  <section>
+    <h2>Serviços</h2>
+    <div class="card"><span>Corte</span><span class="preco">R$ 35</span></div>
+    <div class="card"><span>Barba</span><span class="preco">R$ 25</span></div>
+    <div class="card"><span>Corte + Barba</span><span class="preco">R$ 55</span></div>
+    <div class="card"><span>Sobrancelha</span><span class="preco">R$ 10</span></div>
+  </section>
+
+  <section>
+    <h2>Nosso trabalho</h2>
+    <div class="galeria">
+      <img src="fotos/foto1.jpg" alt="Corte masculino">
+      <img src="fotos/foto2.jpg" alt="Barba feita">
+      <img src="fotos/foto3.jpg" alt="Ambiente da barbearia">
+      <img src="fotos/foto4.jpg" alt="Corte degradê">
+    </div>
+  </section>
+
+  <section class="centro">
+    <h2>Onde estamos</h2>
+    <p>Rua Exemplo, 123 - Bairro<br>Segunda a sábado, das 9h às 19h</p>
+    <a class="botao" href="https://maps.google.com/?q=Rua+Exemplo+123">Ver no mapa</a>
+  </section>
+
+  <footer>© Barbearia do João</footer>
+  <a class="flutuante" href="https://wa.me/5500000000000">WhatsApp</a>
+</body>
+</html>
